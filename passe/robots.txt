@@ -1,0 +1,3 @@
+# Outil interne CHEF JEAN — non destiné à l'indexation
+User-agent: *
+Disallow: /
